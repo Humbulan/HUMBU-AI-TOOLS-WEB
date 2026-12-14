@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Enterprise content studio for Humbu Wandeme Trading Enterprise.">
+  <title>Humbu AI Tools | Business Content Studio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Humbu AI Tools home"><span class="brand-mark">H</span><span>HUMBU <strong>AI TOOLS</strong></span></a>
+    <span class="prototype-tag">ENTERPRISE STUDIO</span>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">YOUR BUSINESS, BETTER WORDS</p>
+      <h1>Make your next message <span>matter.</span></h1>
+      <p class="hero-copy">Create useful first drafts for construction, IT, tenders, and client support.</p>
+    </section>
+
+    <div class="workspace">
+      <section class="panel form-panel" aria-labelledby="form-title">
+        <div class="panel-heading">
+          <div><p class="step">STEP 01</p><h2 id="form-title">Business details</h2></div>
+          <span class="heading-icon" aria-hidden="true">✦</span>
+        </div>
+        <form id="content-form">
+          <label for="businessName">Business name</label>
+          <input id="businessName" name="businessName" maxlength="100" value="Humbu Wandeme Trading Enterprise" required>
+
+          <label for="serviceType">Service Sector</label>
+          <select id="serviceType" name="serviceType">
+            <option value="General Trade">General Trade</option>
+            <option value="Construction & Paving">Construction & Paving</option>
+            <option value="Architectural Drafting">Architectural Drafting</option>
+            <option value="Cyber Security & IT">Cyber Security & IT</option>
+            <option value="Software Engineering">Software Engineering</option>
+            <option value="Municipal Tenders">Municipal Tenders</option>
+            <option value="Fleet & Logistics">Fleet & Logistics</option>
+          </select>
+
+          <div class="field-row">
+            <div>
+              <label for="contentType">Content type</label>
+              <select id="contentType" name="contentType">
+                <option value="whatsapp">WhatsApp Quick Quote</option>
+                <option value="proposal">IT / Tech Proposal</option>
+                <option value="tender">Tender Cover Letter</option>
+                <option value="social">Social media post</option>
+                <option value="email">Marketing email</option>
+                <option value="product">Service description</option>
+                <option value="support">Customer support reply</option>
+              </select>
+            </div>
+            <div>
+              <label for="tone">Writing tone</label>
+              <select id="tone" name="tone">
+                <option value="professional">Professional</option>
+                <option value="friendly">Friendly</option>
+                <option value="persuasive">Persuasive</option>
+                <option value="simple">Simple</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="audience">Target audience</label>
+          <input id="audience" name="audience" maxlength="120" value="Municipal clients" placeholder="e.g. Municipalities, small businesses">
+
+          <label for="details">Message / Project details</label>
+          <textarea id="details" name="details" maxlength="500" rows="3" required placeholder="What is the specific project?">Building shell and concrete slab for a 3-bedroom house, plus paving.</textarea>
+
+          <div class="actions">
+            <button class="button primary" id="generate-btn" type="submit"><span>✦</span> Generate draft</button>
+            <button class="button secondary" id="regenerate-btn" type="button" disabled>↻ Try another version</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel output-panel" aria-labelledby="output-title">
+        <div class="panel-heading output-heading">
+          <div><p class="step">STEP 02</p><h2 id="output-title">Your content draft</h2></div>
+          <span class="draft-status" id="draft-status">READY</span>
+        </div>
+        <div id="empty-state" class="empty-state">
+          <div class="empty-illustration" aria-hidden="true"><span>✎</span></div>
+          <h3>Your next great message starts here.</h3>
+          <p>Select your service and content type, then generate.</p>
+        </div>
+        <pre id="draft-output" class="draft-output" aria-live="polite" hidden></pre>
+        <div class="output-actions">
+          <button class="button secondary" id="copy-btn" type="button" disabled>▣ Copy draft</button>
+          <button class="button secondary" id="download-btn" type="button" disabled>↓ Download .txt</button>
+        </div>
+        <p class="status-message" id="status-message" role="status">Review every draft before publishing.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
